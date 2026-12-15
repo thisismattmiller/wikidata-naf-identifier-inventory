@@ -298,7 +298,9 @@ def main():
         (docs / "index.html").write_text(
             '<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             '<meta name="description" content="What the external identifiers on a Wikidata bibliographic name actually link to: the data behind each of Mark Twain\'s 315 identifiers, how a machine can get it, how it is serialised, and how useful it is beyond Wikidata.">\n'
-            + head + "</style>\n</head>\n<body>\n" + body + "\n</body>\n</html>\n")
+            + head + "</style>\n</head>\n<body>\n" + body + "\n"
+            + '''<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "f09496fc47cb4d31ae2591c0f4945c3e"}'></script><!-- End Cloudflare Web Analytics -->'''
+            + "\n</body>\n</html>\n")
     print(f"{len(out)} sites -> {an / 'map_data.json'} and atlas.html; domains: {meta['domain_counts']}")
 
 
